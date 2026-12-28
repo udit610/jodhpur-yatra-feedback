@@ -1,97 +1,289 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Jodhpur Yatra Feedback 🙏</title>
+<meta name="theme-color" content="#1f5cb0">
 <meta property="og:title" content="Jodhpur Yatra Feedback 🙏">
 <meta property="og:description" content="23 to 29 December 2026 · Nakoda ji · Jaisalmer · Jirawala · 72 Jinalaya · Pawapuri · Ranakpur · Osian ji · Jodhpur">
 <meta property="og:image" content="https://jodhpur-yatra.vercel.app/img/ranakpur.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;700&family=Yatra+One&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}
-body{font-family:Inter,system-ui,sans-serif;background:#2b1408;color:#3a2410;margin:0}
-.hero{position:relative;height:62vh;min-height:380px;overflow:hidden}
-.hero img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.1)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,20,8,.15),rgba(43,20,8,0) 40%,rgba(43,20,8,.88))}
-.hero-text{position:absolute;left:0;right:0;bottom:0;z-index:2;text-align:center;color:#fff8ee;padding:24px 18px 30px}
-.hero-text .jai{letter-spacing:.35em;font-size:12px;font-weight:700;color:#fbbf24;text-transform:uppercase}
-.hero-text h1{font-family:Fraunces,serif;font-size:clamp(34px,8vw,56px);margin:8px 0 6px;line-height:1.05;text-shadow:0 2px 18px rgba(0,0,0,.5)}
-.hero-text p{margin:0;font-size:15px;color:#fde68a;font-weight:600}
-.flag{display:flex;height:6px}
-.flag div{flex:1}
-.wrap{max-width:640px;margin:-26px auto 0;padding:0 14px 48px;position:relative;z-index:3}
-.card{background:#fffdf7;border-radius:22px;padding:26px 22px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
-.route{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:6px}
-.route figure{margin:0;border-radius:14px;overflow:hidden;position:relative;aspect-ratio:4/3}
-.route img{width:100%;height:100%;object-fit:cover;display:block}
-.route figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 8px 6px;font-size:11px;font-weight:700;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.75))}
-label{display:block;font-weight:700;margin:24px 0 10px;font-size:15px}
-label .hi{color:#b45309;font-weight:600}
-.stars{display:flex;gap:4px}
-.stars button{font-size:38px;line-height:1;background:none;border:none;cursor:pointer;color:#e7dcc8;padding:2px;transition:transform .12s,color .12s}
-.stars button:hover{transform:scale(1.15)}
-.stars button.on{color:#f59e0b;text-shadow:0 2px 10px rgba(245,158,11,.45)}
-.places{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.places button{padding:0;border:3px solid transparent;border-radius:14px;overflow:hidden;cursor:pointer;background:none;position:relative;aspect-ratio:4/3;font:inherit}
-.places img{width:100%;height:100%;object-fit:cover;display:block}
-.places span{position:absolute;left:0;right:0;bottom:0;padding:14px 6px 6px;font-size:11px;font-weight:700;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.8))}
-.places button.on{border-color:#f59e0b;box-shadow:0 8px 22px rgba(245,158,11,.45)}
-.chips button{margin:4px 6px 0 0;padding:10px 18px;border-radius:999px;border:1.5px solid #e5d3b3;background:#fff;cursor:pointer;font:inherit;font-weight:600}
-.chips button.on{background:#b45309;color:#fff;border-color:#b45309}
-textarea,input{width:100%;padding:12px;border:1.5px solid #e5d3b3;border-radius:12px;font:inherit;background:#fff}
-textarea:focus,input:focus{outline:2px solid #f59e0b;border-color:transparent}
-#send{width:100%;margin-top:30px;padding:16px;border:none;border-radius:14px;background:linear-gradient(135deg,#d97706,#b45309);color:#fff;font-size:17px;font-weight:700;cursor:pointer;box-shadow:0 12px 28px rgba(180,83,9,.4)}
-#send:disabled{opacity:.6}
-#msg{text-align:center;margin-top:16px;font-weight:700;color:#b45309}
-.foot{text-align:center;color:#d6b48c;font-size:13px;margin-top:22px}
+:root{
+  color-scheme:light;
+  --wall:#1f5cb0; --wall-deep:#123a7c; --night:#0c2454;
+  --marble:#f7f8fb; --ink:#0f2352; --ink-soft:#43547d; --line:#8b9ac0;
+  --marigold:#ffb01f; --sand:#efb04a; --flag:#cf2a1c;
+  --display:"Yatra One","Mukta",system-ui,sans-serif;
+  --gutter:max(20px,5vw,env(safe-area-inset-left,0px));
+}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--ink);font:500 17px/1.5 Mukta,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,p{margin:0}
+h2{font:400 clamp(30px,7.6vw,46px)/1.12 var(--display);text-wrap:balance}
+h2 [lang=hi]{display:block}
+svg{display:block;overflow:visible}
+input,textarea,button{font:inherit;color:inherit}
+.in{max-width:1120px;margin-inline:auto}
+.band{position:relative;padding:clamp(48px,8vw,88px) var(--gutter)}
+.wall{background:var(--wall) url(/img/limewash.webp) 50% 0/440px;color:#fff}
+.sub{margin-top:12px;max-width:34em}
+.pick{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+
+/* hero */
+.hero{position:relative;min-height:min(100vh - 30px,980px);min-height:min(100svh - 30px,980px);display:flex;flex-direction:column;overflow:hidden;text-align:center}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 12%,#5b94dd8c,#1f5cb000 70%),linear-gradient(#1f5cb000 55%,#0c245499)}
+.toran{position:absolute;inset:0 0 auto;width:100%;height:92px}
+.hero-text{position:relative;padding:clamp(98px,14vh,124px) var(--gutter) clamp(34px,5vh,52px)}
+.hero h1{font:400 clamp(54px,17vw,108px)/1 var(--display);text-shadow:0 3px 0 #123a7c}
+.hero h1 [lang=en]{display:block;margin-top:10px;font-size:clamp(25px,6.6vw,40px);text-shadow:0 2px 0 #123a7c}
+.hero .date{margin-top:8px;font-size:clamp(18px,4.6vw,21px)}
+.arcade{position:relative;flex:1;display:flex;justify-content:center;align-items:flex-end;gap:clamp(16px,2.2vw,34px);--w:clamp(226px,min(84vw,47vh),440px)}
+.arcade svg{flex:none;width:calc(var(--w)*var(--s))}
+.door{transform-box:fill-box;transform:scaleX(0)}
+.door.l{transform-origin:0 50%}.door.r{transform-origin:100% 50%}
+.flagline{position:relative;height:30px;background:linear-gradient(#d8261c 0 5px,#f9b016 5px 10px,#fff 10px 20px,#138a4b 20px 25px,#0c2454 25px)}
+
+/* lamps */
+.rates{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:44px clamp(40px,7vw,96px)}
+.intro{align-self:center}
+.intro h2{font-size:clamp(29px,7.4vw,40px)}
+.rate{scroll-margin-top:24px}
+.rate header{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;line-height:1.25;margin-bottom:12px}
+.rate b{display:block;font-size:20px}
+.rate output{text-align:right;color:#ffd98a;font-weight:700}
+.rate output span{display:block}
+.niches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,2vw,12px)}
+.niche{position:relative;display:block;border-radius:40% 40% 6px 6px}
+.niche::before{content:"";position:absolute;inset:-16% -24% -6%;background:radial-gradient(closest-side,#ff9226a1 40%,#ff7a1000);opacity:0;transition:opacity .35s}
+.niche svg{position:relative;width:100%}
+.fire{opacity:0;transition:opacity .3s}
+.flame{transform-box:fill-box;transform-origin:50% 100%;transform:scale(0);transition:transform .38s cubic-bezier(.3,1.7,.5,1)}
+.lit::before,.lit .fire{opacity:1}
+.lit .flame{transform:none}
+.niche,.niche *{transition-delay:var(--d,0s)}
+.niche:has(:focus-visible){outline:3px solid #fff;outline-offset:3px}
+.rate.first b{font:400 27px/1.15 var(--display)}
+.rate.first [lang=hi]{font-size:20px}
+.err{margin-top:14px;padding:10px 14px;background:#fff;color:#b01f13;border-radius:8px;font-weight:700}
+.err:empty{display:none}
+
+/* places */
+.marble{background:var(--marble)}
+.scallop::before{content:"";position:absolute;inset:0 0 auto;height:16px;background:radial-gradient(circle at 50% 0,var(--wall-deep) 13px,#123a7c00 13.6px) 50% 0/30px 16px repeat-x}
+.places{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px clamp(14px,2.6vw,32px);margin-top:44px}
+.place{position:relative;display:block;text-align:center;line-height:1.2}
+.place svg{width:100%;color:var(--wall)}
+.place .name{display:block;margin-top:12px;padding:8px 4px;border-radius:8px;transition:background .2s}
+.place b{display:block;font-size:19px}
+.place :checked~.name{background:var(--marigold)}
+.place:has(:focus-visible){outline:3px solid var(--wall);outline-offset:6px;border-radius:6px}
+.mala{transform-origin:100px 16px;transform:scaleY(0);opacity:0;transition:transform .5s cubic-bezier(.3,1.5,.5,1),opacity .12s}
+:checked~svg .mala{transform:none;opacity:1}
+
+/* join */
+.sand{background:var(--sand);text-align:center;padding-bottom:210px}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2.4vw,24px);max-width:680px;margin:32px auto 0}
+.doors label{position:relative;padding:22px 6px 18px;background:#fff;border-radius:12px;font-size:19px;line-height:1.2;transition:background .2s,color .2s,transform .2s;box-shadow:0 5px 0 #b8741a}
+.doors [lang=hi]{display:block;font:400 clamp(30px,8.6vw,44px)/1.2 var(--display)}
+.doors .on{background:var(--ink);color:#fff;transform:translateY(5px);box-shadow:none}
+.doors label:has(:focus-visible){outline:3px solid var(--ink);outline-offset:4px}
+.skyline{position:absolute;inset:auto 0 -1px;width:100%;height:170px;pointer-events:none}
+
+/* words */
+.words{padding-top:36px;padding-bottom:250px}
+.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px clamp(20px,3vw,36px);margin-top:36px}
+.fields label{display:flex;flex-direction:column;line-height:1.25}
+.fields b{font-size:19px}
+.fields label [lang=hi]{color:var(--ink-soft);margin-bottom:10px;flex:1}
+.fields textarea,.fields input{width:100%;padding:14px;border:2px solid var(--line);border-radius:10px;background:#fff;font-size:18px;line-height:1.45;font-weight:500}
+.fields textarea{min-height:140px;resize:vertical;display:block}
+.fields :is(textarea,input):focus{outline:3px solid var(--wall);outline-offset:0;border-color:#fff}
+.fields ::placeholder{color:#5c6b92;opacity:1}
+#send{align-self:end;grid-column:span 2;padding:16px 20px 14px;border:0;border-radius:12px;background:var(--flag);color:#fff;font:400 27px/1.15 var(--display);cursor:pointer;box-shadow:0 6px 0 #8d160c;transition:transform .15s,box-shadow .15s,background .15s}
+#send [lang=hi]{display:block;font-size:20px}
+#send:hover{background:#dc3323}
+#send:active{transform:translateY(6px);box-shadow:none}
+#send:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+#send:disabled{opacity:.7;cursor:progress}
+#msg{min-height:1.5em;margin-top:20px;font-weight:700;color:#b01f13}
+footer{background:var(--night);color:#dbe6fb;text-align:center;padding:8px var(--gutter) max(40px,env(safe-area-inset-bottom,0px))}
+footer p{max-width:36em;margin-inline:auto;text-wrap:balance}
+
+/* thank you: a wall of lamps */
+#thanks{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;text-align:center;overflow:hidden;background-image:linear-gradient(#0c2454a6,#0c24547a 50%,#0c2454a6),url(/img/limewash.webp)}
+#thanks[hidden]{display:none}
+.lamps{flex:1 1 0;display:grid;grid-template-columns:repeat(var(--c),62px);justify-content:center;align-content:end;gap:16px 14px;padding:18px 0;overflow:hidden}
+.lamps+div+.lamps{align-content:start}
+.say{padding:14px var(--gutter) 18px}
+.say h2{font-size:clamp(50px,14vw,96px);line-height:1.1;outline:0}
+.say p{font-size:clamp(20px,5.2vw,26px);line-height:1.35;margin-top:6px}
+
+@media(max-width:760px){
+  .places{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 18px}
+  .fields{grid-template-columns:minmax(0,1fr)}#send{grid-column:auto;margin-top:8px}
+  .skyline{height:130px}.sand{padding-bottom:172px}.words{padding-bottom:190px}
+}
+@media(prefers-reduced-motion:no-preference){
+  .door{animation:open 1.7s .45s cubic-bezier(.6,0,.2,1) backwards}
+  @keyframes open{from{transform:scaleX(1)}}
+}
+@media(prefers-reduced-motion:reduce){*,::before{transition:none!important}}
 </style></head><body>
-<div class="hero"><img src="/img/ranakpur.jpg" alt="Ranakpur Jain Temple">
-<div class="hero-text"><div class="jai">🙏 Jai Jinendra 🙏</div>
-<h1>Jodhpur Yatra<br>Feedback</h1>
-<p>23 to 29 December 2026</p></div></div>
-<div class="flag"><div style="background:#f97316"></div><div style="background:#fff"></div><div style="background:#dc2626"></div><div style="background:#16a34a"></div><div style="background:#1d4ed8"></div></div>
-<div class="wrap"><div class="card">
-<div class="route" id="route"></div>
-<div id="form"></div>
-<button id="send">Submit Feedback 🙏</button><div id="msg"></div>
-</div><div class="foot">Nakoda ji · Jaisalmer · Jirawala · 72 Jinalaya · Pawapuri · Ranakpur · Osian ji · Jodhpur</div></div>
-<script>
-const places=[["Nakoda ji","nakoda"],["Jaisalmer","jaisalmer"],["Jirawala","jirawala"],["72 Jinalaya","jinalaya72"],["Pawapuri","pawapuri"],["Ranakpur","ranakpur"],["Osian ji","osian"],["Jodhpur","jodhpur"]];
-const route=document.getElementById('route');
-places.forEach(([name,img])=>{const f=document.createElement('figure');f.innerHTML=`<img src="/img/${img}.jpg" alt="${name}"><figcaption>${name}</figcaption>`;route.appendChild(f);});
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <path id="arch" d="M18 270V122A16.4 16.4 0 0 1 22.3 92A15.9 15.9 0 0 1 34.9 65.4A15.3 15.3 0 0 1 54.8 45.3A15.2 15.2 0 0 1 80.6 34C78.2 22.8 95.7 23.6 100 16C104.3 23.6 121.8 22.8 119.4 34A15.2 15.2 0 0 1 145.2 45.3A15.3 15.3 0 0 1 165.1 65.4A15.9 15.9 0 0 1 177.7 92A16.4 16.4 0 0 1 182 122V270Z"/>
+  <path id="taak" d="M5 74V36A8.2 8.2 0 0 1 9 21.3A7.9 7.9 0 0 1 20.2 11.8C19 6.3 27.8 6.7 30 3C32.2 6.7 41 6.3 39.8 11.8A7.9 7.9 0 0 1 51 21.3A8.2 8.2 0 0 1 55 36V74Z"/>
+  <clipPath id="archClip"><use href="#arch"/></clipPath>
+  <clipPath id="taakClip"><use href="#taak"/></clipPath>
+  <linearGradient id="recess" x2="0" y2="1"><stop stop-color="#0a1f4b"/><stop offset="1" stop-color="#1a4488"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".55" r=".66"><stop stop-color="#ffc23c"/><stop offset=".42" stop-color="#f48a1c"/><stop offset="1" stop-color="#a8380f"/></radialGradient>
+  <linearGradient id="fl" x2="0" y2="1"><stop stop-color="#ffdf6b"/><stop offset=".5" stop-color="#fff6cf"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <linearGradient id="clay" x2="1" y2="0"><stop stop-color="#e07a45"/><stop offset="1" stop-color="#9c3f1c"/></linearGradient>
+  <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#2f74cf"/><stop offset="1" stop-color="#184a96"/></linearGradient>
+  <g id="genda"><circle r="5.6" fill="#e8710a"/><circle r="4.1" fill="none" stroke="#ffa52b" stroke-width="2.2" stroke-dasharray="1.9 .9"/><circle r="1.7" fill="#ffc64d"/></g>
+  <g id="genda2"><circle r="5.6" fill="#f2a100"/><circle r="4.1" fill="none" stroke="#ffd95c" stroke-width="2.2" stroke-dasharray="1.9 .9"/><circle r="1.7" fill="#ffeb9c"/></g>
+  <g id="phool"><g fill="#fff"><ellipse cy="-6.5" rx="2.7" ry="4.6"/><ellipse cy="-6.5" rx="2.7" ry="4.6" transform="rotate(60)"/><ellipse cy="-6.5" rx="2.7" ry="4.6" transform="rotate(120)"/><ellipse cy="-6.5" rx="2.7" ry="4.6" transform="rotate(180)"/><ellipse cy="-6.5" rx="2.7" ry="4.6" transform="rotate(240)"/><ellipse cy="-6.5" rx="2.7" ry="4.6" transform="rotate(300)"/></g><circle r="2.6" fill="#ffb01f"/></g>
+  <g id="frame">
+    <path fill="url(#panel)" fill-rule="evenodd" d="M3 3H197V270H3Z M18 270V122A16.4 16.4 0 0 1 22.3 92A15.9 15.9 0 0 1 34.9 65.4A15.3 15.3 0 0 1 54.8 45.3A15.2 15.2 0 0 1 80.6 34C78.2 22.8 95.7 23.6 100 16C104.3 23.6 121.8 22.8 119.4 34A15.2 15.2 0 0 1 145.2 45.3A15.3 15.3 0 0 1 165.1 65.4A15.9 15.9 0 0 1 177.7 92A16.4 16.4 0 0 1 182 122V270Z"/>
+    <path fill="none" stroke="#fff" stroke-width="3" d="M3 270V3H197V270"/>
+    <path fill="none" stroke="#fff" stroke-width="1" stroke-dasharray="1 4.2" stroke-linecap="round" d="M8.5 268V8.500H191.500V268"/>
+    <use href="#arch" fill="none" stroke="#fff" stroke-width="5"/>
+    <use href="#phool" x="28" y="29"/><use href="#phool" x="172" y="29"/>
+    <path fill="currentColor" d="M-7 0H207L200 -9H0Z"/><path fill="currentColor" d="M-7 0H207V3.500H-7Z"/><path fill="#0c2454" opacity=".28" d="M-7 0H207V3.500H-7Z"/>
+    <path fill="#0c2454" opacity=".28" d="M3 3H197V8H3Z"/>
+  </g>
+</defs></svg>
+
+<div id="page">
+<header class="hero wall">
+  <svg class="toran" id="toran" aria-hidden="true"></svg>
+  <div class="hero-text">
+    <h1><span lang="hi">जोधपुर यात्रा</span> <span lang="en">Jodhpur Yatra Feedback</span></h1>
+    <p class="date">23 to 29 December 2026</p>
+  </div>
+  <div class="arcade" id="arcade" aria-hidden="true"></div>
+</header>
+<div class="flagline" aria-hidden="true"></div>
+
+<main><form id="form" novalidate autocomplete="off">
+  <section class="band wall"><div class="in">
+    <div class="rates" id="rates"><div class="intro">
+      <h2><span lang="hi">दीये जलाकर बताइए</span> Light the lamps to rate</h2>
+      <p class="sub"><span lang="hi">1 दीया = खराब, 5 दीये = उत्तम</span><br>1 lamp is poor, 5 lamps is excellent</p>
+    </div></div>
+  </div></section>
+
+  <section class="band marble scallop"><div class="in">
+    <h2><span lang="hi">सबसे पसंदीदा स्थान</span> Favourite places</h2>
+    <p class="sub"><span lang="hi">जितने चाहें उतने चुनें</span> · Pick any number</p>
+    <div class="places" id="places"></div>
+  </div></section>
+
+  <section class="band sand"><div class="in">
+    <h2 id="joinq"><span lang="hi">क्या आप फिर आएंगे?</span> Would you join again?</h2>
+    <div class="doors" id="join" role="radiogroup" aria-labelledby="joinq"></div>
+  </div><svg class="skyline" data-fill="#f7f8fb" data-far="#f8d596" data-rib="#efb04a" aria-hidden="true"></svg></section>
+
+  <section class="band marble words"><div class="in">
+    <h2><span lang="hi">अपने शब्दों में</span> In your own words</h2>
+    <div class="fields" id="fields"></div>
+    <p id="msg" role="status"></p>
+  </div><svg class="skyline" data-fill="#0c2454" data-far="#a9bfe6" data-rib="#2b569f" aria-hidden="true"></svg></section>
+</form></main>
+<footer><p>Nakoda&nbsp;ji&nbsp;· Jaisalmer&nbsp;· Jirawala&nbsp;· 72&nbsp;Jinalaya&nbsp;· Pawapuri&nbsp;· Ranakpur&nbsp;· Osian&nbsp;ji&nbsp;· Jodhpur</p></footer>
+</div>
+
+<section id="thanks" class="wall" hidden>
+  <div class="lamps" aria-hidden="true"></div>
+  <div class="say"><h2 tabindex="-1" lang="hi">जय जिनेन्द्र!</h2><p>Jai Jinendra!<br>Thank you for your feedback.<br><span lang="hi">आपके सुझावों के लिए धन्यवाद</span></p></div>
+  <div class="lamps" aria-hidden="true"></div>
+</section>
+
+<script>{
+const $=id=>document.getElementById(id), state={};
+
+/* name, Hindi name, photo, photo width/height, horizontal focus of the crop */
+const places=[["Nakoda ji","नाकोड़ा जी","nakoda",1.333,.49],["Jaisalmer","जैसलमेर","jaisalmer",1.499,.55],["Jirawala","जीरावला","jirawala",1.332,.52],["72 Jinalaya","72 जिनालय","jinalaya72",1.007,.5],["Pawapuri","पावापुरी","pawapuri",1.5,.52],["Ranakpur","रणकपुर","ranakpur",1.501,.51],["Osian ji","ओसियां जी","osian",1.5,.66],["Jodhpur","जोधपुर","jodhpur",1.793,.64]];
 const ratings=[["Overall experience","कुल अनुभव","overall"],["Trains","ट्रेन","trains"],["Stay","ठहराव","stay"],["Food","भोजन","food"],["Daily planning","रोज़ की योजना","planning"],["Organisation","व्यवस्था","organisation"],["Value for Rs 8,000","₹8,000 का मूल्य","value"]];
-const state={};const form=document.getElementById('form');
-ratings.forEach(([en,hi,key])=>{
-  const l=document.createElement('label');l.innerHTML=`${en} <span class="hi">/ ${hi}</span>`;form.appendChild(l);
-  const d=document.createElement('div');d.className='stars';
-  for(let i=1;i<=5;i++){const b=document.createElement('button');b.type='button';b.textContent='★';b.setAttribute('aria-label',i+' stars');
-    b.onclick=()=>{state[key]=i;[...d.children].forEach((c,j)=>c.classList.toggle('on',j<i));};d.appendChild(b);}
-  form.appendChild(d);
+const levels=[["Poor","खराब"],["Fair","ठीक-ठाक"],["Good","अच्छा"],["Very good","बहुत अच्छा"],["Excellent","उत्तम"]];
+const questions=[["Best part of the trip","यात्रा का सबसे अच्छा हिस्सा","best_part"],["What should improve?","क्या सुधार होना चाहिए?","improve"],["Any other suggestion","कोई अन्य सुझाव","suggestion"]];
+
+/* a carved arch with a temple seen through it */
+const bay=([,,img,ar,fx],extra='',attr='')=>{const h=256,w=h*ar;
+  return `<svg viewBox="-7 -9 214 279" aria-hidden="true" ${attr}><g clip-path="url(#archClip)"><image href="/img/${img}.jpg" x="${Math.min(18,Math.max(182-w,100-fx*w)).toFixed(1)}" y="15" width="${w.toFixed(1)}" height="${h}" preserveAspectRatio="none"/><use href="#arch" transform="translate(3 4)" fill="none" stroke="#0a1c45" stroke-width="9" opacity=".34"/>${extra[0]||''}</g><use href="#frame"/>${extra[1]||''}</svg>`};
+
+const door=(x,c)=>`<g class="door ${c}"><rect x="${x}" y="10" width="82" height="262" fill="#0d6470"/>${[62,112,162,212].map(y=>`<rect x="${x+10}" y="${y}" width="62" height="40" fill="#0a4f5a" stroke="#2c8f98" stroke-width="1.5"/><circle cx="${x+41}" cy="${y+20}" r="4" fill="#ffb01f"/>`).join('')}<rect x="${c=='l'?x+79:x}" y="10" width="3" height="262" fill="#07373f"/></g>`;
+const by=n=>places.find(p=>p[2]==n);
+$('arcade').innerHTML=[["osian",.6],["jinalaya72",.68],["jaisalmer",.8],["ranakpur",1],["pawapuri",.8],["jodhpur",.68],["jirawala",.6]]
+  .map(([n,s])=>bay(by(n),s==1?[door(18,'l')+door(100,'r')]:'',`style="--s:${s}"`)).join('');
+
+/* marigolds */
+const ball=(x,y,i)=>`<use href="#genda${i%2?2:''}" x="${x.toFixed(1)}" y="${y.toFixed(1)}"/>`;
+{ const leaf=(x,y,r)=>`<path transform="translate(${x} ${y}) rotate(${r})" d="M0 0C7 9 6 22 0 32C-6 22 -7 9 0 0Z" fill="#1f8a4c"/><path transform="translate(${x} ${y}) rotate(${r})" d="M0 2V28" stroke="#0d5f31"/>`;
+  let s=''; const W=132;
+  for(let x=22;x<W;x+=22) s+=leaf(x,2+30*(1-((x-66)/66)**2),(66-x)/9);
+  for(let i=0;i<=14;i++){const x=i*W/14;s+=ball(x,2+30*(1-((x-66)/66)**2),i)}
+  for(const x of [0,W]) for(let i=1;i<7;i++) s+=ball(x,2+i*9.4,i);
+  $('toran').innerHTML=`<defs><pattern id="tp" width="${W}" height="92" patternUnits="userSpaceOnUse">${s}</pattern></defs><rect width="100%" height="92" fill="url(#tp)"/>`; }
+const mala=(()=>{let s='',i=0;
+  for(let y=196;y>126;y-=10.4) s+=ball(14,y,i)+ball(186,y,i++);
+  for(let k=0;k<=24;k++){const t=Math.PI*k/24;s+=ball(100-86*Math.cos(t),122-100*Math.sin(t),i+k)}
+  return `<g class="mala">${s}<path d="M8 202H20L17 220H11Z M180 202H192L189 220H183Z" fill="#cf2a1c"/></g>`})();
+
+/* a wall niche with a clay lamp in it */
+const niche=`<svg viewBox="0 0 60 78" aria-hidden="true"><use href="#taak" fill="url(#recess)"/><use class="fire" href="#taak" fill="url(#glow)"/><g clip-path="url(#taakClip)"><use href="#taak" transform="translate(3 4)" fill="none" stroke="#07173a" stroke-width="6" opacity=".4"/></g><g class="flame"><circle cx="30" cy="42" r="15" fill="#ffe27a" opacity=".38"/><path d="M30 56C17 47 25 36 30.500 21C34 36 43 47 30 56Z" fill="url(#fl)"/><path d="M30 56C25.500 51 27.500 47 30 42C32.500 47 34.500 51 30 56Z" fill="#ff9d2e"/></g><path d="M13 55Q30 60 47 55Q45 70 30 70Q15 70 13 55Z" fill="url(#clay)"/><ellipse cx="30" cy="55.500" rx="17" ry="3.200" fill="#7c2f14"/><use href="#taak" fill="none" stroke="#fff" stroke-width="2.400"/><path d="M1 74.500H59" stroke="#fff" stroke-width="4"/></svg>`;
+
+const light=(els,n,from=0)=>els.forEach((e,j)=>{e.style.setProperty('--d',j<n?Math.max(0,j-from)*.09+'s':'0s');e.classList.toggle('lit',j<n)});
+$('rates').insertAdjacentHTML('beforeend',ratings.map(([en,hi,k],r)=>`<div class="rate${r?'':' first'}" id="r-${k}"><header><div id="l-${k}"><b>${en}</b><span lang="hi">${hi}</span></div><output></output></header>
+  <div class="niches" role="radiogroup" aria-labelledby="l-${k}">${levels.map(([w],i)=>`<label class="niche"><input class="pick" type="radio" name="${k}" value="${i+1}" aria-label="${i+1} of 5, ${w}">${niche}</label>`).join('')}</div>${r?'':'<p class="err" role="alert"></p>'}</div>`).join(''));
+ratings.forEach(([,,k])=>{const row=$('r-'+k),els=[...row.querySelectorAll('.niche')];
+  row.onchange=e=>{const n=+e.target.value,[w,hi]=levels[n-1];light(els,n,state[k]||0);state[k]=n;
+    row.querySelector('output').innerHTML=`<span>${w}</span><span lang="hi">${hi}</span>`;
+    if(k=='overall')row.querySelector('.err').textContent='';};});
+
+$('places').innerHTML=places.map(p=>`<label class="place"><input class="pick" type="checkbox" value="${p[0]}">${bay(p,['',mala])}<span class="name"><b>${p[0]}</b><span lang="hi">${p[1]}</span></span></label>`).join('');
+$('places').onchange=()=>{state.favourite_place=[...$('places').querySelectorAll(':checked')].map(c=>c.value)};
+
+$('join').innerHTML=["Yes / हाँ","Maybe / शायद","No / नहीं"].map(o=>{const [en,hi]=o.split(' / ');return `<label><input class="pick" type="radio" name="join_again" value="${o}"><span lang="hi">${hi}</span>${en}</label>`}).join('');
+$('join').onchange=e=>{state.join_again=e.target.value;[...$('join').children].forEach(l=>l.classList.toggle('on',l.contains(e.target)))};
+
+$('fields').innerHTML=questions.map(([en,hi,k])=>`<label><b>${en}</b><span lang="hi">${hi}</span><textarea id="${k}" rows="4"></textarea></label>`).join('')
+  +`<label class="who"><b>Your name (optional)</b><span lang="hi">आपका नाम (वैकल्पिक)</span><input id="name" type="text" autocomplete="name" placeholder="Leave blank to stay anonymous"></label><button id="send">Submit Feedback <span lang="hi">प्रतिक्रिया भेजें</span></button>`;
+$('fields').oninput=e=>{state[e.target.id]=e.target.value};
+
+/* temple skylines between the sections */
+document.querySelectorAll('.skyline').forEach((el,n)=>{const {fill,far,rib}=el.dataset;
+  const tower=(x,s,c,flag)=>`<g transform="translate(${x} 170) scale(${s})"><path fill="${c}" d="M-46 0V-34C-45 -74 -24 -112 -9 -132H9C24 -112 45 -74 46 -34V0Z M-58 0V-24C-57 -46 -46 -62 -38 -72C-30 -62 -20 -46 -19 -24V0Z M19 0V-24C20 -46 30 -62 38 -72C46 -62 57 -46 58 -24V0Z M-13 -132C-13 -139 13 -139 13 -132Z M-6 -138C-7 -148 7 -148 6 -138Z M-1.200 -146H1.200V-154H-1.200Z"/>${flag?`<path fill="none" stroke="${rib}" stroke-width="1.600" opacity=".7" d="M-22 -30C-21 -72 -10 -106 -4 -128M22 -30C21 -72 10 -106 4 -128M0 -30V-128M-46 -30H46M-41 -56H41M-31 -84H31M-19 -110H19"/><path stroke="${c}" stroke-width="2" d="M10 -128V-172"/><path fill="#cf2a1c" d="M11 -172C22 -177 28 -166 42 -171L36 -164L41 -157C28 -153 22 -163 11 -158Z"/>`:''}</g>`;
+  const hall=(x,w)=>`<path fill="${fill}" d="M${x} 170V138H${x+w}V170Z M${x-5} 138H${x+w+5}L${x+w-2} 131H${x+2}Z M${x+w*.2} 131C${x+w*.24} 108 ${x+w*.76} 108 ${x+w*.8} 131Z"/>`;
+  el.innerHTML=`<defs><pattern id="sk${n}" width="560" height="170" patternUnits="userSpaceOnUse">${tower(40,.62,far)+tower(196,.8,far)+tower(352,.6,far)+tower(478,.5,far)+hall(134,84)+hall(396,96)+tower(100,.74,fill,1)+tower(272,.93,fill,1)+tower(523,.6,fill,1)+`<rect y="160" width="560" height="10" fill="${fill}"/>`}</pattern></defs><g><rect width="100%" height="170" fill="url(#sk${n})"/></g>`;
+  const fit=()=>{const s=el.clientHeight/170;el.lastElementChild.setAttribute('transform',`scale(${s})`);el.lastElementChild.firstElementChild.setAttribute('width',el.clientWidth/s)};
+  fit();addEventListener('resize',fit);
 });
-const fl=document.createElement('label');fl.innerHTML='Favourite places, pick any number <span class="hi">/ सबसे पसंदीदा स्थान</span>';form.appendChild(fl);
-const pd=document.createElement('div');pd.className='places';
-places.forEach(([name,img])=>{const b=document.createElement('button');b.type='button';b.innerHTML=`<img src="/img/${img}.jpg" alt="${name}"><span>${name}</span>`;
-  b.onclick=()=>{b.classList.toggle('on');state.favourite_place=[...pd.children].filter(c=>c.classList.contains('on')).map(c=>c.dataset.name);};b.dataset.name=name;pd.appendChild(b);});
-form.appendChild(pd);
-const jl=document.createElement('label');jl.innerHTML='Would you join again? <span class="hi">/ क्या आप फिर आएंगे?</span>';form.appendChild(jl);
-const jd=document.createElement('div');jd.className='chips';
-["Yes / हाँ","Maybe / शायद","No / नहीं"].forEach(o=>{const b=document.createElement('button');b.type='button';b.textContent=o;
-  b.onclick=()=>{state.join_again=o;[...jd.children].forEach(c=>c.classList.toggle('on',c===b));};jd.appendChild(b);});
-form.appendChild(jd);
-[["Best part of the trip","यात्रा का सबसे अच्छा हिस्सा","best_part"],["What should improve?","क्या सुधार होना चाहिए?","improve"],["Any other suggestion","कोई अन्य सुझाव","suggestion"]].forEach(([en,hi,key])=>{
-  const l=document.createElement('label');l.innerHTML=`${en} <span class="hi">/ ${hi}</span>`;form.appendChild(l);
-  const t=document.createElement('textarea');t.rows=3;t.oninput=()=>state[key]=t.value;form.appendChild(t);
-});
-const nl=document.createElement('label');nl.innerHTML='Your name (optional) <span class="hi">/ आपका नाम (वैकल्पिक)</span>';form.appendChild(nl);
-const ni=document.createElement('input');ni.type='text';ni.placeholder='Leave blank to stay anonymous';ni.oninput=()=>state.name=ni.value;form.appendChild(ni);
-document.getElementById('send').onclick=async()=>{
-  const msg=document.getElementById('msg');
-  if(!state.overall){msg.textContent='Please give an overall rating first ⭐';window.scrollTo({top:0,behavior:'smooth'});return;}
-  msg.textContent='Sending...';
+
+const celebrate=()=>{
+  $('page').hidden=true;$('thanks').hidden=false;scrollTo(0,0);
+  const c=Math.ceil(innerWidth/76)+1;
+  document.querySelectorAll('.lamps').forEach(l=>{l.style.setProperty('--c',c);
+    l.innerHTML=`<span class="niche">${niche}</span>`.repeat(c*Math.max(1,Math.floor((l.clientHeight-20)/97)));
+    [...l.children].forEach(e=>e.style.setProperty('--d',(.3+Math.random()*2.2).toFixed(2)+'s'));
+    l.offsetWidth;[...l.children].forEach(e=>e.classList.add('lit'));});
+  document.querySelector('.say h2').focus({preventScroll:true});
+};
+
+$('form').onsubmit=async e=>{
+  e.preventDefault();
+  const msg=$('msg'),send=$('send');
+  if(!state.overall){const row=$('r-overall');msg.textContent='';
+    row.querySelector('.err').textContent='Please light the lamps for your overall rating first / कृपया पहले कुल अनुभव बताइए';
+    row.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'});
+    row.querySelector('input').focus({preventScroll:true});return;}
+  msg.textContent='Sending...';send.disabled=true;
   try{
     const r=await fetch('/api/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(state)});
     const d=await r.json();
-    msg.textContent=d.ok?'🙏 Jai Jinendra! Thank you for your feedback.':'Something went wrong, please try again.';
-    if(d.ok)document.getElementById('send').disabled=true;
-  }catch(e){msg.textContent='Something went wrong, please try again.';}
+    if(d.ok)return celebrate();
+  }catch(e){}
+  msg.textContent='Something went wrong, please try again.';send.disabled=false;
 };
-</script></body></html>
+}</script></body></html>
