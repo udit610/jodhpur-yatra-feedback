@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jodhpur Yatra Feedback 🙏</title>
+<meta property="og:title" content="Jodhpur Yatra Feedback 🙏">
+<meta property="og:description" content="23 to 29 December 2026 · Nakoda ji · Jaisalmer · Jirawala · 72 Jinalaya · Pawapuri · Ranakpur · Osian ji · Jodhpur">
+<meta property="og:image" content="https://jodhpur-yatra.vercel.app/img/ranakpur.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,sans-serif;background:#2b1408;color:#3a2410;margin:0}
+.hero{position:relative;height:62vh;min-height:380px;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,20,8,.15),rgba(43,20,8,0) 40%,rgba(43,20,8,.88))}
+.hero-text{position:absolute;left:0;right:0;bottom:0;z-index:2;text-align:center;color:#fff8ee;padding:24px 18px 30px}
+.hero-text .jai{letter-spacing:.35em;font-size:12px;font-weight:700;color:#fbbf24;text-transform:uppercase}
+.hero-text h1{font-family:Fraunces,serif;font-size:clamp(34px,8vw,56px);margin:8px 0 6px;line-height:1.05;text-shadow:0 2px 18px rgba(0,0,0,.5)}
+.hero-text p{margin:0;font-size:15px;color:#fde68a;font-weight:600}
+.flag{display:flex;height:6px}
+.flag div{flex:1}
+.wrap{max-width:640px;margin:-26px auto 0;padding:0 14px 48px;position:relative;z-index:3}
+.card{background:#fffdf7;border-radius:22px;padding:26px 22px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.route{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:6px}
+.route figure{margin:0;border-radius:14px;overflow:hidden;position:relative;aspect-ratio:4/3}
+.route img{width:100%;height:100%;object-fit:cover;display:block}
+.route figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 8px 6px;font-size:11px;font-weight:700;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+label{display:block;font-weight:700;margin:24px 0 10px;font-size:15px}
+label .hi{color:#b45309;font-weight:600}
+.stars{display:flex;gap:4px}
+.stars button{font-size:38px;line-height:1;background:none;border:none;cursor:pointer;color:#e7dcc8;padding:2px;transition:transform .12s,color .12s}
+.stars button:hover{transform:scale(1.15)}
+.stars button.on{color:#f59e0b;text-shadow:0 2px 10px rgba(245,158,11,.45)}
+.places{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.places button{padding:0;border:3px solid transparent;border-radius:14px;overflow:hidden;cursor:pointer;background:none;position:relative;aspect-ratio:4/3;font:inherit}
+.places img{width:100%;height:100%;object-fit:cover;display:block}
+.places span{position:absolute;left:0;right:0;bottom:0;padding:14px 6px 6px;font-size:11px;font-weight:700;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.places button.on{border-color:#f59e0b;box-shadow:0 8px 22px rgba(245,158,11,.45)}
+.chips button{margin:4px 6px 0 0;padding:10px 18px;border-radius:999px;border:1.5px solid #e5d3b3;background:#fff;cursor:pointer;font:inherit;font-weight:600}
+.chips button.on{background:#b45309;color:#fff;border-color:#b45309}
+textarea,input{width:100%;padding:12px;border:1.5px solid #e5d3b3;border-radius:12px;font:inherit;background:#fff}
+textarea:focus,input:focus{outline:2px solid #f59e0b;border-color:transparent}
+#send{width:100%;margin-top:30px;padding:16px;border:none;border-radius:14px;background:linear-gradient(135deg,#d97706,#b45309);color:#fff;font-size:17px;font-weight:700;cursor:pointer;box-shadow:0 12px 28px rgba(180,83,9,.4)}
+#send:disabled{opacity:.6}
+#msg{text-align:center;margin-top:16px;font-weight:700;color:#b45309}
+.foot{text-align:center;color:#d6b48c;font-size:13px;margin-top:22px}
+</style></head><body>
+<div class="hero"><img src="/img/ranakpur.jpg" alt="Ranakpur Jain Temple">
+<div class="hero-text"><div class="jai">🙏 Jai Jinendra 🙏</div>
+<h1>Jodhpur Yatra<br>Feedback</h1>
+<p>23 to 29 December 2026</p></div></div>
+<div class="flag"><div style="background:#f97316"></div><div style="background:#fff"></div><div style="background:#dc2626"></div><div style="background:#16a34a"></div><div style="background:#1d4ed8"></div></div>
+<div class="wrap"><div class="card">
+<div class="route" id="route"></div>
+<div id="form"></div>
+<button id="send">Submit Feedback 🙏</button><div id="msg"></div>
+</div><div class="foot">Nakoda ji · Jaisalmer · Jirawala · 72 Jinalaya · Pawapuri · Ranakpur · Osian ji · Jodhpur</div></div>
+<script>
+const places=[["Nakoda ji","nakoda"],["Jaisalmer","jaisalmer"],["Jirawala","jirawala"],["72 Jinalaya","jinalaya72"],["Pawapuri","pawapuri"],["Ranakpur","ranakpur"],["Osian ji","osian"],["Jodhpur","jodhpur"]];
+const route=document.getElementById('route');
+places.forEach(([name,img])=>{const f=document.createElement('figure');f.innerHTML=`<img src="/img/${img}.jpg" alt="${name}"><figcaption>${name}</figcaption>`;route.appendChild(f);});
+const ratings=[["Overall experience","कुल अनुभव","overall"],["Trains","ट्रेन","trains"],["Stay","ठहराव","stay"],["Food","भोजन","food"],["Daily planning","रोज़ की योजना","planning"],["Organisation","व्यवस्था","organisation"],["Value for Rs 8,000","₹8,000 का मूल्य","value"]];
+const state={};const form=document.getElementById('form');
+ratings.forEach(([en,hi,key])=>{
+  const l=document.createElement('label');l.innerHTML=`${en} <span class="hi">/ ${hi}</span>`;form.appendChild(l);
+  const d=document.createElement('div');d.className='stars';
+  for(let i=1;i<=5;i++){const b=document.createElement('button');b.type='button';b.textContent='★';b.setAttribute('aria-label',i+' stars');
+    b.onclick=()=>{state[key]=i;[...d.children].forEach((c,j)=>c.classList.toggle('on',j<i));};d.appendChild(b);}
+  form.appendChild(d);
+});
+const fl=document.createElement('label');fl.innerHTML='Favourite places, pick any number <span class="hi">/ सबसे पसंदीदा स्थान</span>';form.appendChild(fl);
+const pd=document.createElement('div');pd.className='places';
+places.forEach(([name,img])=>{const b=document.createElement('button');b.type='button';b.innerHTML=`<img src="/img/${img}.jpg" alt="${name}"><span>${name}</span>`;
+  b.onclick=()=>{b.classList.toggle('on');state.favourite_place=[...pd.children].filter(c=>c.classList.contains('on')).map(c=>c.dataset.name);};b.dataset.name=name;pd.appendChild(b);});
+form.appendChild(pd);
+const jl=document.createElement('label');jl.innerHTML='Would you join again? <span class="hi">/ क्या आप फिर आएंगे?</span>';form.appendChild(jl);
+const jd=document.createElement('div');jd.className='chips';
+["Yes / हाँ","Maybe / शायद","No / नहीं"].forEach(o=>{const b=document.createElement('button');b.type='button';b.textContent=o;
+  b.onclick=()=>{state.join_again=o;[...jd.children].forEach(c=>c.classList.toggle('on',c===b));};jd.appendChild(b);});
+form.appendChild(jd);
+[["Best part of the trip","यात्रा का सबसे अच्छा हिस्सा","best_part"],["What should improve?","क्या सुधार होना चाहिए?","improve"],["Any other suggestion","कोई अन्य सुझाव","suggestion"]].forEach(([en,hi,key])=>{
+  const l=document.createElement('label');l.innerHTML=`${en} <span class="hi">/ ${hi}</span>`;form.appendChild(l);
+  const t=document.createElement('textarea');t.rows=3;t.oninput=()=>state[key]=t.value;form.appendChild(t);
+});
+const nl=document.createElement('label');nl.innerHTML='Your name (optional) <span class="hi">/ आपका नाम (वैकल्पिक)</span>';form.appendChild(nl);
+const ni=document.createElement('input');ni.type='text';ni.placeholder='Leave blank to stay anonymous';ni.oninput=()=>state.name=ni.value;form.appendChild(ni);
+document.getElementById('send').onclick=async()=>{
+  const msg=document.getElementById('msg');
+  if(!state.overall){msg.textContent='Please give an overall rating first ⭐';window.scrollTo({top:0,behavior:'smooth'});return;}
+  msg.textContent='Sending...';
+  try{
+    const r=await fetch('/api/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(state)});
+    const d=await r.json();
+    msg.textContent=d.ok?'🙏 Jai Jinendra! Thank you for your feedback.':'Something went wrong, please try again.';
+    if(d.ok)document.getElementById('send').disabled=true;
+  }catch(e){msg.textContent='Something went wrong, please try again.';}
+};
+</script></body></html>
